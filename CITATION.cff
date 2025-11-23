@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Benchmarking Post-Quantum Cryptography"
+abstract: >
+  Modular benchmarking and analysis toolkit for classical and post-quantum
+  cryptography with CLI, GUI, and reproducible data exports.
+authors:
+  - family-names: Miller
+    given-names: Matt
+    orcid: "https://orcid.org/0000-0002-1825-0097"
+    affiliation: "Independent researcher"
+  - name: Additional Contributor
+    affiliation: "Independent collaborator"
+version: "0.1.0"
+date-released: 2025-11-23
+repository-code: "https://github.com/mattm/Benchmarking-Post-Quantum-Cryptography"
+license: "MIT"
+preferred-citation:
+  type: article
+  title: "Benchmarking Post-Quantum Cryptography"
+  authors:
+    - family-names: Miller
+      given-names: Matt
+      orcid: "https://orcid.org/0000-0002-1825-0097"
+    - name: Additional Contributor
+  journal: "Journal of Open Source Software (submitted)"
+  year: 2025
+  notes: "Pending DOI assignment upon acceptance."

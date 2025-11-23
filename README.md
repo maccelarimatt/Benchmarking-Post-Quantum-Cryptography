@@ -261,10 +261,12 @@ If the shared library is not discovered automatically, point `PQCBENCH_NATIVE_LI
 Extended guides live under `docs/` and are ready to publish with MkDocs or Sphinx:
 - `docs/algorithm-implementations.md` — backend overview and benchmarking notes per algorithm family.
 - `docs/image-encryption-pipeline.md` — GUI walkthrough.
-- `docs/llm-integration-guide.md` — configuration tips for the assistant panel.
-- `docs/security/` — estimator models, RSA resource analysis, brute-force baselines, side-channel methodology, and native backend checklists.
-- `docs/testing/validation-coverage.md` — coverage snapshot for runners and adapters.
-- `docs/issues/` — known caveats and troubleshooting notes.
+- `docs/llm-integration-guide.md` - configuration tips for the assistant panel.
+- `docs/security/` - estimator models, RSA resource analysis, brute-force baselines, side-channel methodology, and native backend checklists.
+- `docs/testing/validation-coverage.md` - coverage snapshot for runners and adapters.
+- `docs/issues/` - known caveats and troubleshooting notes.
+- `docs/user_guide.md` - end-to-end walkthrough for the CLI, GUI, and benchmark figure regeneration.
+- `paper/` - JOSS paper sources (`paper.md`, `paper.bib`, and figure assets).
 
 ## Repo map
 
