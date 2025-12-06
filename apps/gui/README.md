@@ -59,3 +59,26 @@ Notes
   algorithm is not supported by your local liboqs build (e.g., XMSSMT), you’ll
   see an error message in the Status panel.
 - Mechanism selection honors the same env vars as the CLI (e.g., `PQCBENCH_KYBER_ALG`).
+
+Standalone desktop build (PyInstaller + pywebview)
+- Install desktop deps in your venv: `pip install -r requirements-dev.txt` (includes `pywebview` and `pyinstaller`).
+- Run the desktop app directly (without packing) for a quick check: `python apps/gui/src/desktop_launcher.py`.
+- Build a standalone executable (includes Flask server + assets):
+  - Windows PowerShell:
+    ```
+    pyinstaller --noconfirm --clean `
+      --name pqcbench-gui `
+      --add-data "apps/gui/src/templates;templates" `
+      --add-data "apps/gui/src/static;static" `
+      apps/gui/src/desktop_launcher.py
+    ```
+  - macOS/Linux:
+    ```
+    pyinstaller --noconfirm --clean \
+      --name pqcbench-gui \
+      --add-data "apps/gui/src/templates:templates" \
+      --add-data "apps/gui/src/static:static" \
+      apps/gui/src/desktop_launcher.py
+    ```
+- The bundle appears under `dist/pqcbench-gui/`. Launch `pqcbench-gui` (or `pqcbench-gui.exe` on Windows) to open a native window that embeds the existing Flask GUI.
+- If you rely on native crypto libs (e.g., liboqs), make sure the corresponding `.dll/.so/.dylib` is discoverable at runtime (place it next to the executable or adjust `PATH`/`LD_LIBRARY_PATH`/`DYLD_LIBRARY_PATH` before launching).

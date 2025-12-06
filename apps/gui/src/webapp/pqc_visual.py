@@ -10,7 +10,7 @@ import sys
 import time
 import importlib
 
-import entropy_tools
+from . import entropy_tools
 from dataclasses import dataclass
 from pathlib import Path
 from types import ModuleType

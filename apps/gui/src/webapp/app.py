@@ -32,8 +32,8 @@ import secrets
 import hashlib
 import io
 import math
-import pqc_visual
-import entropy_tools
+from . import pqc_visual
+from . import entropy_tools
 
 
 _HERE = Path(__file__).resolve()
@@ -2507,7 +2507,3 @@ def _heuristic_analysis(compare: dict) -> str:
 
 if __name__ == "__main__":
     app.run(debug=True)
-
-
-
-
